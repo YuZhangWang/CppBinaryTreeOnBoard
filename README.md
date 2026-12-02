@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/55BinaryTreeOnBoard` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppBinaryTreeOnBoard`](https://github.com/YuZhangWang/CppBinaryTreeOnBoard) |
-| 配套博客 | [Binary Tree On Board](https://yuzhang.wang/project-cpp-binary-tree-on-board/) |
+| 配套博客 | [Binary Tree On Board](https://yuzhang.wang/179-cpp-binary-tree-on-board/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Binary Tree On Board](https://yuzhang.wang/project-cpp-binary-tree-on-board/)
+- 博客文章：[Binary Tree On Board](https://yuzhang.wang/179-cpp-binary-tree-on-board/)
 - GitHub 仓库：[CppBinaryTreeOnBoard](https://github.com/YuZhangWang/CppBinaryTreeOnBoard)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
